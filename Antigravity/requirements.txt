@@ -1,0 +1,11 @@
+# ADMET_Analysis — Python 3.11 or newer
+# Install everything:   python -m pip install -r requirements.txt     (or:  python setup_install.py)
+admet-ai>=2.0        # ADMET predictions (Stanford). Pulls PyTorch + Chemprop — large download on first install
+rdkit>=2023.9        # chemistry toolkit (SMILES, descriptors, synthetic-accessibility score)
+pandas>=2.0
+numpy>=1.26
+openpyxl>=3.1        # Excel export
+tqdm>=4.60
+matplotlib>=3.5    # screening attrition funnel plot
+ipykernel>=6.0       # lets Antigravity / VS Code / Jupyter run the notebook with this Python
+notebook>=7.0       # optional fallback: run  jupyter notebook  in a terminal

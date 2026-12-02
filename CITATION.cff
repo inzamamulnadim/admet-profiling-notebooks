@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this notebook in your work, please cite it as below."
+title: "ADMET Profiling and Lead Selection: a switchable 7-step notebook (Google Colab and Antigravity)"
+type: software
+authors:
+  - family-names: "Nadim"
+    given-names: "Inzamamul Hoque"
+version: "1.0.0"
+date-released: "2026-12-03"
+license: MIT
+keywords:
+  - ADMET
+  - drug discovery
+  - Lipinski
+  - virtual screening
+  - ADMET-AI
+  - RDKit
